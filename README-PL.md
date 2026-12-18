@@ -94,19 +94,6 @@ Skróty: **Ctrl + 1…9** przełączają kolejne zakładki.
 
 ---
 
-## 🚀 Instalacja i uruchomienie
-
-```bash
-pip install customtkinter
-python HyperLine.py
-```
-
-- Wymagany **Python 3.9+** i **Windows 10 / 11**.
-- Większość zmian wymaga **uprawnień administratora** — na ekranie *Przegląd* jest przycisk „Uruchom jako administrator”.
-- Ustawienia aplikacji zapisują się w `~/.hyperline/settings.json`, a pobrane ikony w `~/.hyperline/icons`.
-
----
-
 ## 📜 Historia wersji
 
 ### v1.4 — szkło, ikony i dopracowanie okna
