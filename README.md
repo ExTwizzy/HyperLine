@@ -96,19 +96,6 @@ Shortcuts: **Ctrl + 1…9** switch between consecutive tabs.
 
 ---
 
-## 🚀 Installation and usage
-
-```bash
-pip install customtkinter
-python HyperLine.py
-```
-
-- Requires **Python 3.9+** and **Windows 10 / 11**.
-- Most changes need **administrator privileges**. The *Overview* screen has a "Run as administrator" button.
-- App settings are stored in `~/.hyperline/settings.json` and downloaded icons in `~/.hyperline/icons`.
-
----
-
 ## 📜 Changelog
 
 ### v1.4: glass, icons and window polish
