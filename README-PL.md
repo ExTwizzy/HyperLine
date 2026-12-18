@@ -17,9 +17,9 @@
 
 ## 📖 Czym jest HyperLine?
 
-HyperLine to aplikacja z nowoczesnym, ciemnym interfejsem (z możliwością przełączenia na jasny), która zbiera w jednym miejscu **160 przełączników i akcji** do optymalizacji Windowsa: czyszczenie systemu, wydajność, prywatność, telemetrię, usługi, sieć, personalizację oraz usuwanie zbędnych aplikacji. Do tego dochodzi instalator programów (winget), menedżer aplikacji Microsoft, odinstalowywanie programów, informacje o sprzęcie i narzędzia systemowe.
+HyperLine to aplikacja która zbiera w jednym miejscu **160 przełączników i akcji** do optymalizacji Windowsa: czyszczenie systemu, wydajność, prywatność, telemetrię, usługi, sieć, personalizację oraz usuwanie zbędnych aplikacji. Do tego dochodzi instalator programów (winget), menedżer aplikacji Microsoft, odinstalowywanie programów, informacje o sprzęcie i narzędzia systemowe.
 
-Cały program to **jeden plik `.py`** — bez instalatora, bez dodatkowych zasobów (logo jest osadzone w kodzie).
+Cały program to exe — bez instalatora, bez dodatkowych zasobów (logo jest osadzone w kodzie).
 
 > Projekt rozwijał się od wersji **1.0 (jako WinForge)** do **1.4 (HyperLine)**. Poniżej znajdziesz dokładną historię zmian.
 
