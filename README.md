@@ -17,9 +17,9 @@
 
 ## 📖 What is HyperLine?
 
-HyperLine is an app with a modern dark interface (switchable to light) that gathers **160 toggles and actions** for optimizing Windows in one place: system cleanup, performance, privacy, telemetry, services, networking, personalization and removal of unwanted apps. On top of that it includes a program installer (winget), a Microsoft apps manager, an uninstaller, hardware information and system tools.
+HyperLine is an app that gathers **160 toggles and actions** for optimizing Windows in one place: system cleanup, performance, privacy, telemetry, services, networking, personalization and removal of unwanted apps. On top of that it includes a program installer (winget), a Microsoft apps manager, an uninstaller, hardware information and system tools.
 
-The whole program is **one `.py` file**: no installer and no extra assets (the logo is embedded in the code).
+The whole program is exe file - no installer and no extra assets (the logo is embedded in the code).
 
 > **Note:** the app's user interface is currently in **Polish**.
 
