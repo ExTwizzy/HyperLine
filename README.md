@@ -18,7 +18,8 @@
 <br><br>
 
 <!-- Główny zrzut ekranu (wrzuć zaokrąglony PNG do folderu assets/) -->
-<img src="assets/preview.png" alt="HyperLine UI Preview" width="840">
+<img src="assets/<img width="1093" height="755" alt="image" src="https://github.com/user-attachments/assets/3769705c-2e75-41b9-9bb2-c3b98625aeaf" />
+" alt="HyperLine UI Preview" width="840">
 
 <br><br>
 
