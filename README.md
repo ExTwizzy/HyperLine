@@ -32,7 +32,7 @@
 <br><br>
 
 <!-- Przycisk pobierania: zamień TWOJ_NICK i TWOJE_REPO na swoje dane (w całym pliku) -->
-<a href="https://github.com/TWOJ_NICK/TWOJE_REPO/releases/latest">
+<a href="https://github.com/ExTwizzy/HyperLine/releases/tag/HyperLine">
   <img src="https://img.shields.io/badge/POBIERZ_TERAZ-fafafa?style=for-the-badge&label=%E2%AC%87&labelColor=0a0a0a" height="34" alt="Pobierz najnowszą wersję HyperLine">
 </a>
 
