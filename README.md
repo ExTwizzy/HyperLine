@@ -25,7 +25,7 @@
 <!-- Dynamiczne statystyki (czarno-białe, for-the-badge) -->
 <img src="https://img.shields.io/badge/RELEASE-v1.5-fafafa?style=for-the-badge&labelColor=0a0a0a" alt="Release">
 <img src="https://img.shields.io/github/downloads/TWOJ_NICK/TWOJE_REPO/total?style=for-the-badge&label=DOWNLOADS&color=fafafa&labelColor=0a0a0a" alt="Downloads">
-<img src="https://img.shields.io/github/stars/TWOJ_NICK/TWOJE_REPO?style=for-the-badge&label=STARS&color=fafafa&labelColor=0a0a0a" alt="Stars">
+<img src="https://img.shields.io/github/stars/ExTwizzy/HyperLine?style=for-the-badge&label=STARS&color=fafafa&labelColor=0a0a0a" alt="Stars">
 <img src="https://img.shields.io/github/forks/TWOJ_NICK/TWOJE_REPO?style=for-the-badge&label=FORKS&color=fafafa&labelColor=0a0a0a" alt="Forks">
 <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-27272a?style=for-the-badge&labelColor=0a0a0a" alt="Platform">
 
