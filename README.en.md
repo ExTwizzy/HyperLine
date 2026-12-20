@@ -1,158 +1,189 @@
 <div align="center">
 
-# ⚡ HyperLine
+<!-- Optional: custom transparent PNG logo -->
+<!-- <img src="assets/logo.png" width="76" alt="HyperLine Logo"> -->
 
-**Optymalizator, czyścik i narzędzie prywatności dla Windows — w jednym pliku.**
+# HyperLine
 
-![Wersja](https://img.shields.io/badge/wersja-1.4-white?style=for-the-badge&labelColor=222224)
-![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Platforma](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
-![GUI](https://img.shields.io/badge/GUI-CustomTkinter-2B2B2E?style=for-the-badge)
+**A minimalist Windows 10/11 optimizer, cleaner and privacy tool in a single EXE file**
+<br>
+<sub>Create by <b>EX$TONY</b> &nbsp;·&nbsp; v1.5</sub>
 
-*Create by **EX$TONY***
+<br>
+
+<!-- Language switcher -->
+<a href="README.md"><img src="https://img.shields.io/badge/PL-27272a?style=for-the-badge&logoColor=white" alt="PL"></a>
+<a href="README.en.md"><img src="https://img.shields.io/badge/EN-0a0a0a?style=for-the-badge&logoColor=white" alt="EN"></a>
+
+<br><br>
+
+<!-- Main screenshot (drop a rounded PNG into assets/) -->
+<img src="assets/preview.png" alt="HyperLine UI Preview" width="840">
+
+<br><br>
+
+<!-- Dynamic badges (monochrome, for-the-badge) -->
+<img src="https://img.shields.io/badge/RELEASE-v1.5-fafafa?style=for-the-badge&labelColor=0a0a0a" alt="Release">
+<img src="https://img.shields.io/github/downloads/TWOJ_NICK/TWOJE_REPO/total?style=for-the-badge&label=DOWNLOADS&color=fafafa&labelColor=0a0a0a" alt="Downloads">
+<img src="https://img.shields.io/github/stars/TWOJ_NICK/TWOJE_REPO?style=for-the-badge&label=STARS&color=fafafa&labelColor=0a0a0a" alt="Stars">
+<img src="https://img.shields.io/github/forks/TWOJ_NICK/TWOJE_REPO?style=for-the-badge&label=FORKS&color=fafafa&labelColor=0a0a0a" alt="Forks">
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-27272a?style=for-the-badge&labelColor=0a0a0a" alt="Platform">
+
+<br><br>
+
+<!-- Download button -->
+<a href="https://github.com/TWOJ_NICK/TWOJE_REPO/releases/latest">
+  <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20NOW-fafafa?style=for-the-badge&color=fafafa&labelColor=0a0a0a" height="34" alt="Download Now">
+</a>
 
 </div>
 
 ---
 
-## 📖 Czym jest HyperLine?
+### 📖 What is HyperLine?
 
-HyperLine to aplikacja która zbiera w jednym miejscu **160 przełączników i akcji** do optymalizacji Windowsa: czyszczenie systemu, wydajność, prywatność, telemetrię, usługi, sieć, personalizację oraz usuwanie zbędnych aplikacji. Do tego dochodzi instalator programów (winget), menedżer aplikacji Microsoft, odinstalowywanie programów, informacje o sprzęcie i narzędzia systemowe.
+HyperLine gathers **160 toggles and actions** for optimizing Windows in one place: system cleanup, performance, privacy, telemetry, services, networking, personalization and removal of unwanted apps. On top of that, it includes a program installer (`winget`), a Microsoft apps manager, an uninstaller, hardware information and system tools.
 
-Cały program to exe — bez instalatora, bez dodatkowych zasobów (logo jest osadzone w kodzie).
+The whole program is a **single `.exe` file** — no installer and no extra assets (the logo is embedded in the app). The interface is available in both **English** and **Polish**, featuring dark and light themes with Acrylic transparency.
 
-> Projekt rozwijał się od wersji **1.0 (jako WinForge)** do **1.4 (HyperLine)**. Poniżej znajdziesz dokładną historię zmian.
-
-<!-- 📸 Tu wstaw zrzuty ekranu, np.:
-<p align="center"><img src="screenshots/przeglad.png" width="800"></p>
--->
+> The project grew from version **1.0 (named WinForge)** to **1.5 (HyperLine)**.
 
 ---
 
-## ✨ Najważniejsze funkcje
+### ✨ Key features
 
-| | |
-|---|---|
-| 🧹 **Czyszczenie** | pliki tymczasowe, Prefetch, cache Windows Update, kosz, miniatury, logi, WinSxS, SFC, DISM, optymalizacja dysku |
-| 🚀 **Wydajność** | plan *Ultimate Performance*, hibernacja, efekty wizualne, tryb gry, Game DVR, MMCSS, indeksowanie, SysMain |
-| 🔒 **Prywatność** | telemetria, Cortana, Copilot, Recall, historia aktywności, ID reklamowe, lokalizacja, Bing w Start |
-| 📡 **Telemetria** | 20 przełączników, w tym blokada domen szpiegowskich Microsoft w pliku `hosts` |
-| 🌐 **Sieć** | czyszczenie DNS, reset Winsock / TCP/IP, DNS Cloudflare / Google, autotuning TCP, ECN, rezerwacja QoS |
-| 🎨 **Personalizacja** | motyw paska zadań i aplikacji, przezroczystość, kompaktowy Eksplorator, układy przyciągania okien |
-| ⚙️ **Usługi** | 33 grupy usług Windows włączane/wyłączane jednym kliknięciem |
-| 🛠️ **System** | HPET, MPO, IPv6/Teredo, Defender, zapora, rezerwowane miejsce, aktualizacje, plan zasilania |
-| 🗑️ **Debloat** | Xbox, Clipchamp, Teams, Skype, OneDrive, Pogoda, Wiadomości, Solitaire i inne |
-| 📦 **Instalator (winget)** | 34 popularne programy instalowane z jednej listy |
-| 🪟 **Aplikacje Microsoft** | 59 aplikacji — instalacja i odinstalowanie |
-| 💽 **Sterowniki i narzędzia** | 19 sprawdzonych narzędzi (NVIDIA App, AMD Adrenalin, Autoruns, Rufus, HWiNFO, OCCT…) |
-| 🖥️ **Informacje o systemie** | sprzęt i obciążenie CPU/RAM na żywo |
-| 🧰 **Narzędzia systemu** | punkty przywracania, kopia rejestru, CompactOS, czyszczenie pamięci |
+| Module | Features |
+| :--- | :--- |
+| **Cleanup** | `%TEMP%` files, Prefetch, Windows Update cache, Recycle Bin, thumbnails, logs, WinSxS, `SFC`, `DISM`, disk optimization (`TRIM` / defrag). |
+| **Performance** | *Ultimate Performance* power plan, hibernation, visual effects, Game Mode, Game DVR, MMCSS, indexing, SysMain. |
+| **Privacy** | Telemetry, Cortana, Copilot, Recall, activity history, advertising ID, location, Bing in Start, widgets. |
+| **Telemetry** | 20 toggles, including blocking Microsoft spy domains in the `hosts` file, plus NVIDIA, Intel, Office and Edge telemetry. |
+| **Network** | DNS flush, Winsock / TCP/IP reset, Cloudflare / Google / DHCP DNS, TCP autotuning, ECN, QoS reservation. |
+| **Personalization** | Taskbar and app theme, transparency, compact Explorer, snap layouts, system colors, mouse and keyboard sliders. |
+| **Services** | 33 Windows service groups switched on/off with one click. |
+| **System** | HPET, MPO, IPv6/Teredo, Defender, firewall, reserved storage, updates, power plan, CompactOS. |
+| **Debloat** | Xbox, Clipchamp, Teams, Skype, OneDrive, Weather, News, Solitaire and more UWP apps. |
+| **Installer (`winget`)** | 34 popular programs (7-Zip, VS Code, Discord, Brave, OBS, etc.) installable from a single list. |
+| **Microsoft apps** | 59 apps — install and uninstall (including via `winget` / Store). |
+| **Drivers & tools** | 19 trusted tools (NVIDIA App, AMD Adrenalin, Autoruns, Rufus, HWiNFO, OCCT…). |
+| **System information** | Hardware details (CPU, GPU with VRAM, disks, motherboard, BIOS, network) and live CPU/RAM load. |
+| **System tools** | Restore points, registry backup (`.reg`), CompactOS, memory and icon cache cleanup. |
 
 ---
 
-## 🧭 Zakładki (v1.4)
+### 🧭 Tabs (v1.5)
 
-```
-Przegląd
-├─ Czyszczenie · Wydajność · Prywatność · Telemetria · Sieć
-├─ Tweaki · Personalizacja · Usługi · System · Debloat
-├─ Aplikacje Microsoft · Instalator (winget) · Odinstaluj
-├─ Sterowniki i narzędzia
-├─ Informacje o systemie · Narzędzia systemu
-└─ Konsola · Ustawienia
+```text
+Overview
+├─ Optimization: Performance · Privacy · System
+├─ Apps: Microsoft apps · Installer (winget) · Uninstall · Drivers & tools
+└─ System: System information · System tools · Console · Settings
 ```
 
-Skróty: **Ctrl + 1…9** przełączają kolejne zakładki.
+Shortcuts: **Ctrl + 1…9** switch between consecutive tabs.
 
-### Liczba przełączników w kategoriach
+<details>
+<summary><b>📊 Toggles per category (v1.0 → v1.5)</b></summary>
+<br>
 
-| Kategoria | v1.0 | v1.4 |
-|---|:---:|:---:|
-| Czyszczenie | 11 | 11 |
-| Wydajność | 10 | 10 |
-| Prywatność | 13 | 13 |
-| Sieć | 9 | 9 |
-| Tweaki | 15 | 15 |
+| Category | v1.0 | v1.5 |
+| :--- | :---: | :---: |
+| Cleanup | 11 | 11 |
+| Performance | 10 | 10 |
+| Privacy | 13 | 13 |
+| Network | 9 | 9 |
+| Tweaks | 15 | 15 |
 | Debloat | 8 | 8 |
-| **Telemetria** | – | **20** |
-| **Personalizacja** | – | **20** |
-| **Usługi** | – | **33** |
+| **Telemetry** | – | **20** |
+| **Personalization** | – | **20** |
+| **Services** | – | **33** |
 | **System** | – | **21** |
-| **Razem** | **66** | **160** |
+| **Total** | **66** | **160** |
+
+</details>
 
 ---
 
-## 🛡️ Bezpieczeństwo
+### 🚀 Getting started
 
-- Każdy przełącznik ma **poziom ryzyka** (niskie / średnie / wysokie). Przy średnim i wysokim program prosi o potwierdzenie.
-- Przełączniki działają na zasadzie **włącz / wyłącz** — stan jest odczytywany z systemu, więc zmiany można cofnąć.
-- **Autotest** (`Ustawienia → Sprawdź działanie przełączników`) włącza i wyłącza każdy bezpieczny przełącznik, sprawdza, czy zmiana faktycznie zaszła w systemie, i przywraca Twój poprzedni stan. Wyniki trafiają do Konsoli.
-- **Punkt przywracania** i **kopia zapasowa rejestru** (HKCU, HKLM\SOFTWARE, HKLM\SYSTEM → pliki `.reg` w Dokumentach) dostępne z poziomu zakładki *Narzędzia systemu*.
-- Na systemach innych niż Windows program startuje w **trybie demo** i niczego nie zmienia.
+> **Requirements:** Windows 10 or Windows 11 and administrator privileges (for `HKLM` and service changes).
 
-> ⚠️ **Używasz na własną odpowiedzialność.** Przed większymi zmianami utwórz punkt przywracania i kopię rejestru. Opcje oznaczone jako „wysokie” (np. Defender, zapora, UAC, usługi aktualizacji) mogą wpłynąć na bezpieczeństwo systemu.
+1. Download the latest **`HyperLine.exe`** from [Releases](https://github.com/TWOJ_NICK/TWOJE_REPO/releases/latest).
+2. Run the `.exe` file — the app will automatically prompt for administrator privileges.
+3. *(Optional)* No Python installation or extra dependencies required.
 
 ---
 
-## 📜 Historia wersji
+### 🛡️ Safety
 
-### v1.4 — szkło, ikony i dopracowanie okna
-- Nowa, **jaśniejsza paleta ciemnego motywu** (grafitowe tło, oddzielny kolor kart i list, ciemniejsze menu boczne).
-- Tło okna rysowane jako **efekt szkła (Acrylic)** — logo ekranu ładowania jest osadzone w pliku, a Pillow usuwa jego ciemne tło, żeby znak i napis ładnie wyglądały na rozmytym tle.
-- **Domyślna przezroczystość okna 95%**.
-- **Przebudowane ikony aplikacji**: program skanuje źródła ikon zainstalowanych programów, ładuje je z plików lokalnych, a gdy ich brak — pobiera favicon oficjalnej strony.
-- Okno startuje niewidoczne i pojawia się dopiero po ułożeniu całego interfejsu (brak migotania przy starcie).
-- Usunięty własny pasek tytułu z v1.3 (ręczne przeciąganie i zmiana rozmiaru okna) — mniej kodu i stabilniejsze zachowanie okna.
+- Every toggle has a **risk level** (`LOW` / `MEDIUM` / `HIGH`). For medium and high the program asks for confirmation.
+- Toggles work as **on / off** switches and their state is read back from the system, so changes can be reverted.
+- The **self-test** (`Settings → Test that the switches work`) switches every safe toggle on and off, verifies that the change really happened in the system, and then restores your previous state. Results are written to the *Console*.
+- **Restore point** and **registry backup** (`HKCU`, `HKLM\SOFTWARE`, `HKLM\SYSTEM` → `.reg` files in *Documents*) are available in the *System tools* tab.
 
-### v1.3 — okno w stylu szkła
-- Okno **bez systemowej ramki** z własnym paskiem tytułu (kolorowe przyciski zamknij / minimalizuj / maksymalizuj).
-- Własne **przeciąganie i zmiana rozmiaru** okna, przywracanie rozmiaru przy przeciąganiu zmaksymalizowanego okna.
-- **Rozmycie tła Acrylic** (`enable_blur` / `apply_acrylic`) oraz **zaokrąglone rogi** okna.
-- Wymuszony **przycisk na pasku zadań** mimo okna bez ramki.
-- **Prawdziwe ikony** wyciągane z plików `.exe` / `.ico` / `.dll` (np. z `DisplayIcon` w rejestrze) dla zainstalowanych programów.
-
-### v1.2 — nazwa HyperLine, logotypy i pewność działania
-- **Zmiana nazwy: WinForge → HyperLine** (folder danych `~/.hyperline`).
-- **Logotypy aplikacji** (`IconStore`): ikony z Appx, favicony oficjalnych stron zapisywane w cache oraz plakietki z inicjałami jako zapas.
-- **Autotest przełączników** i przycisk **„Odśwież stany z systemu”**.
-- Po zmianach program **rozgłasza powiadomienie o zmianie ustawień** i w razie potrzeby **restartuje Eksplorator**, żeby tweaki działały od razu.
-- Wydzielone, niezawodne **tworzenie punktu przywracania** (włącza ochronę dysku i znosi limit „1 punkt na 24 h”).
-- Presety efektów wizualnych (wydajność / domyślne).
-- Ustawienie **przezroczystości okna**.
-
-### v1.1 — wielka rozbudowa
-- **+94 nowe przełączniki** i **4 nowe kategorie**: Telemetria, Personalizacja, Usługi, System.
-- **Blokada domen szpiegowskich** Microsoft przez plik `hosts` (z możliwością odblokowania).
-- **Aplikacje Microsoft** — instalacja i odinstalowanie 59 aplikacji (także przez winget / Sklep).
-- **Odinstalowywanie programów** z wyszukiwarką.
-- **Sterowniki i narzędzia** — lista 19 pozycji z linkami lub instalacją przez winget.
-- **Informacje o systemie** — płyta, BIOS, CPU, GPU (z VRAM), dyski, audio, sieć oraz **pomiar CPU i RAM na żywo**.
-- **Narzędzia systemu**: punkt przywracania, włączanie/wyłączanie przywracania, czyszczenie pamięci, **CompactOS**, **kopia zapasowa rejestru**.
-- Ustawienia Eksploratora: **pozycja paska zadań**, elementy nawigacji (Galeria / Strona główna).
-- **Animacje** przejść i uruchamiania z opcją wyłączenia.
-
-### v1.0 — start projektu (WinForge)
-- Podstawa programu: **66 przełączników** w 6 kategoriach (Czyszczenie, Wydajność, Prywatność, Sieć, Tweaki, Debloat).
-- Instalator **34 programów** przez winget.
-- Ekran **Przegląd** ze stanem uprawnień i aktywnych ustawień.
-- **Konsola** z logiem wszystkich operacji.
-- Ekran ładowania, jasny / ciemny motyw, przezroczystość okna.
-- Okna potwierdzeń dla ryzykownych operacji, automatyczne podniesienie uprawnień.
-- Tryb demo poza Windowsem.
+> ⚠️ **Use at your own risk.** Create a restore point and a registry backup before making bigger changes. Options marked "HIGH" (e.g. Defender, firewall, UAC, update services) can affect the security of your system.
 
 ---
 
-## 🧱 Technologie
+### 📜 Changelog
 
-- **Python** + **CustomTkinter** (interfejs)
-- **Pillow** (obsługa ikon i logo — instalowany razem z CustomTkinter)
-- Rejestr Windows (`winreg`), PowerShell, `powercfg`, `bcdedit`, `winget`, WinAPI przez `ctypes`
+#### v1.5: bilingual UI, cleaner navigation and polish
+- Added **interface language selection (English / Polski)** in *Settings* (persisted between launches, with a quick restart button).
+- Reorganized the side menu: optimization categories are now grouped into **3 clean tabs** (*Performance*, *Privacy*, *System*).
+- Added a **new app / taskbar icon** generated from the embedded logo (HyperLine star).
+- Added **Windows version and edition detection** (automatically hides options unavailable on the current build, such as Recall or the classic context menu).
+- Improved **`winget` handling** (auto-detection and repair attempt if missing from PATH).
+- Added reset-to-default buttons on mouse and keyboard sliders.
+- Official release distributed as a **standalone `.exe` file**.
+
+#### v1.4: glass, icons and window polish
+- New, **lighter dark theme palette** (graphite background, a separate color for cards and lists, darker side menu).
+- Window background drawn as a **glass (Acrylic) effect**. The splash logo is embedded in the file, and Pillow removes its dark background so the mark and text look good on the blurred backdrop.
+- **Default window opacity of 95%**.
+- **Reworked app icons**: scans icon sources of installed programs, loads them from local files, and falls back to the official website's favicon when none are found.
+- The window starts invisible and appears only after the whole interface has been laid out (no flicker on startup).
+- Removed the custom title bar from v1.3 for less code and more stable window behavior.
+
+#### v1.3: glass-style window
+- **Frameless window** with a custom title bar (colored close / minimize / maximize buttons).
+- Custom **dragging and resizing**, with the previous size restored when dragging a maximized window.
+- **Acrylic background blur** (`enable_blur` / `apply_acrylic`) and **rounded window corners**.
+- Forced **taskbar button** despite the frameless window.
+- **Real icons** extracted from `.exe` / `.ico` / `.dll` files (e.g. from `DisplayIcon` in the registry).
+
+#### v1.2: the HyperLine name, logos and reliability
+- **Renamed: WinForge → HyperLine** (data folder `~/.hyperline`).
+- **App logos** (`IconStore`): Appx icons, official website favicons cached locally, and initials badges as a fallback.
+- **Toggle self-test** and a **"Refresh states from system"** button.
+- After changes the program **broadcasts a settings-change notification** and, when needed, **restarts Explorer** so tweaks take effect immediately.
+- Separated, more reliable **restore point creation** (enables disk protection and lifts the "1 point per 24 h" limit).
+- Visual effects presets (performance / default) and **window opacity** setting.
+
+#### v1.1: major expansion
+- **+94 new toggles** and **4 new categories**: Telemetry, Personalization, Services, System.
+- **Microsoft spy domain blocking** via the `hosts` file (with an unblock option).
+- **Microsoft apps**: install and uninstall 59 apps (also via `winget` / Store).
+- **Program uninstaller** with search.
+- **Drivers & tools**: a list of 19 entries with links or `winget` installation.
+- **System information**: motherboard, BIOS, CPU, GPU (with VRAM), disks, audio, network and **live CPU and RAM monitoring**.
+- **System tools**: restore point, enabling/disabling System Restore, memory cleanup, **CompactOS**, **registry backup**.
+- Explorer settings: **taskbar position**, navigation pane items (Gallery / Home).
+- **Animations** for transitions and startup, with an option to disable them.
+
+#### v1.0: project start (WinForge)
+- Core of the program: **66 toggles** in 6 categories (Cleanup, Performance, Privacy, Network, Tweaks, Debloat).
+- Installer for **34 programs** via `winget`.
+- **Overview** screen showing privilege status and active settings.
+- **Console** logging all operations.
+- Splash screen, light / dark theme, window opacity.
+- Confirmation dialogs for risky operations, automatic privilege elevation.
+- Demo mode outside of Windows.
 
 ---
 
-## 🤝 Współpraca
+### 🤝 Contributing
 
-Znalazłeś błąd albo masz pomysł na nowy tweak? Otwórz **Issue** lub wyślij **Pull Request**. Przy zgłoszeniu błędu podaj wersję Windowsa, wersję HyperLine i fragment logu z zakładki *Konsola*.
+Found a bug or have an idea for a new tweak? Open an **Issue** or send a **Pull Request**. When reporting a bug, include your Windows version, your HyperLine version and a snippet of the log from the *Console* tab.
 
 ---
 
