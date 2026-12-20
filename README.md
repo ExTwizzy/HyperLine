@@ -16,8 +16,6 @@
 <a href="README.en.md"><img src="https://img.shields.io/badge/EN-27272a?style=for-the-badge&logoColor=white" alt="EN"></a>
 
 <br><br>
-
-
 <br><br>
 
 <!-- Dynamiczne statystyki (czarno-białe, for-the-badge) -->
